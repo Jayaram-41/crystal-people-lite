@@ -1,0 +1,183 @@
+import type { UserAccount } from "@/lib/types";
+
+export const USERS: UserAccount[] = [
+  {
+    id: "mgr-01",
+    username: "manager",
+    password: "crystal",
+    name: "Ananya Roy",
+    role: "manager",
+    title: "People Manager",
+  },
+  {
+    id: "emp-01",
+    username: "rahul",
+    password: "crystal",
+    name: "Rahul Das",
+    role: "employee",
+    title: "Warehouse Supervisor",
+  },
+  {
+    id: "emp-02",
+    username: "meera",
+    password: "crystal",
+    name: "Meera Iyer",
+    role: "employee",
+    title: "Cold Room Operator",
+  },
+  {
+    id: "emp-03",
+    username: "arjun",
+    password: "crystal",
+    name: "Arjun Sen",
+    role: "employee",
+    title: "Dispatch Coordinator",
+  },
+  {
+    id: "emp-04",
+    username: "fatima",
+    password: "crystal",
+    name: "Fatima Khan",
+    role: "employee",
+    title: "Quality Analyst",
+  },
+  {
+    id: "emp-05",
+    username: "vikram",
+    password: "crystal",
+    name: "Vikram Patel",
+    role: "employee",
+    title: "Inventory Lead",
+  },
+  {
+    id: "emp-06",
+    username: "sneha",
+    password: "crystal",
+    name: "Sneha Ghosh",
+    role: "employee",
+    title: "HR Coordinator",
+  },
+  {
+    id: "emp-07",
+    username: "imran",
+    password: "crystal",
+    name: "Imran Ali",
+    role: "employee",
+    title: "Fleet Supervisor",
+  },
+  {
+    id: "emp-08",
+    username: "pooja",
+    password: "crystal",
+    name: "Pooja Sharma",
+    role: "employee",
+    title: "Accounts Executive",
+  },
+  {
+    id: "emp-09",
+    username: "deb",
+    password: "crystal",
+    name: "Debjit Banerjee",
+    role: "employee",
+    title: "Maintenance Technician",
+  },
+  {
+    id: "emp-10",
+    username: "nisha",
+    password: "crystal",
+    name: "Nisha Verma",
+    role: "employee",
+    title: "Shift Lead",
+  },
+  {
+    id: "emp-11",
+    username: "karan",
+    password: "crystal",
+    name: "Karan Malhotra",
+    role: "employee",
+    title: "Procurement Associate",
+  },
+  {
+    id: "emp-12",
+    username: "lina",
+    password: "crystal",
+    name: "Lina D'Souza",
+    role: "employee",
+    title: "Customer Operations",
+  },
+  {
+    id: "emp-13",
+    username: "sanjay",
+    password: "crystal",
+    name: "Sanjay Mondal",
+    role: "employee",
+    title: "Loader",
+  },
+  {
+    id: "emp-14",
+    username: "ritu",
+    password: "crystal",
+    name: "Ritu Agarwal",
+    role: "employee",
+    title: "Compliance Officer",
+  },
+  {
+    id: "emp-15",
+    username: "aditya",
+    password: "crystal",
+    name: "Aditya Bose",
+    role: "employee",
+    title: "IT Support",
+  },
+  {
+    id: "emp-16",
+    username: "farah",
+    password: "crystal",
+    name: "Farah Siddiqui",
+    role: "employee",
+    title: "Documentation Clerk",
+  },
+  {
+    id: "emp-17",
+    username: "rohit",
+    password: "crystal",
+    name: "Rohit Nair",
+    role: "employee",
+    title: "Safety Officer",
+  },
+  {
+    id: "emp-18",
+    username: "kavya",
+    password: "crystal",
+    name: "Kavya Reddy",
+    role: "employee",
+    title: "Planning Analyst",
+  },
+  {
+    id: "emp-19",
+    username: "manoj",
+    password: "crystal",
+    name: "Manoj Yadav",
+    role: "employee",
+    title: "Dock Supervisor",
+  },
+  {
+    id: "emp-20",
+    username: "isha",
+    password: "crystal",
+    name: "Isha Chatterjee",
+    role: "employee",
+    title: "Training Associate",
+  },
+];
+
+export const EMPLOYEES = USERS.filter((user) => user.role === "employee");
+
+export function findUser(username: string, password: string): UserAccount | null {
+  const match = USERS.find(
+    (user) =>
+      user.username.toLowerCase() === username.trim().toLowerCase() &&
+      user.password === password,
+  );
+  return match ?? null;
+}
